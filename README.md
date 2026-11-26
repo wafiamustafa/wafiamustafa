@@ -1,8 +1,8 @@
 # Hi, I'm Wafia Mustafa 👋
 
-### Software Engineer | Frontend Tech Lead
+### Software Engineer
 
-I build web applications and developer tools. My main strength is frontend engineering with Angular, and I also have hands-on experience building backend APIs with Node.js and Python. I have worked on application modernization, performance improvements, AI-assisted tools, and full-stack projects.
+I build web applications and developer tools. My main strength is frontend engineering with Angular, and I also have experience building backend APIs with Node.js and Python. I have worked on application modernization, performance improvements, AI-assisted tools, and full-stack projects.
 
 - 🌐 Portfolio: [wafiamustafa.dev](https://wafiamustafa.dev)
 - 💼 Upwork: [Wafia Mustafa](https://www.upwork.com/freelancers/~01b1d2b0a69dd31e11)
